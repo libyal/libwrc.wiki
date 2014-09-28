@@ -1,4 +1,4 @@
-# Examples
+# Python development
 
 ## Open a .rsrc section from an exe file
 ```
